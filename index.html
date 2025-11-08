@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviewBook Landing Page</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    .font-meri { font-family: "Merriweather", serif; }
+    .font-inter { font-family: "Inter", sans-serif; }
+  </style>
+</head>
+<body class="bg-[#121212] text-gray-200 font-inter">
+
+  <!-- Navbar -->
+  <nav class="flex justify-center items-center p-6 mb-4 bg-[#1c1f24] shadow-md">
+    <ul class="flex flex-wrap gap-6 text-gray-400 text-sm sm:text-base">
+      <li><a href="#" class="hover:text-[#bfa97a] transition">Home</a></li>
+      <li><a href="#" class="hover:text-[#bfa97a] transition">Bestseller</a></li>
+      <li><a href="#" class="hover:text-[#bfa97a] transition">Category</a></li>
+      <li><a href="#" class="hover:text-[#bfa97a] transition">Community</a></li>
+      <li><a href="#" class="hover:text-[#bfa97a] transition">Blog</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative bg-[#1f252b] max-w-7xl mx-auto rounded-[40px] py-12 px-8 mt-6 shadow-lg">
+    <div class="flex flex-col md:flex-row items-center justify-between">
+      <!-- Text -->
+      <div class="md:w-1/2 space-y-5">
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#bfa97a] leading-tight font-meri">
+          Book is a <br class="hidden sm:block"> window to the world
+        </h1>
+        <p class="text-gray-400 text-sm md:text-base">
+          Wake up your dream by reading a book every day.
+        </p>
+        <a href="#" class="inline-block bg-[#bfa97a] text-[#121212] font-semibold px-6 py-2 rounded hover:bg-[#c7b589] transition">
+          Read Now
+        </a>
+      </div>
+
+      <!-- Image -->
+      <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+        <img src="media/ilustration.png" alt="Reading Illustration" class="w-72 md:w-80 lg:w-96">
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Now -->
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <div class="flex justify-between items-center mb-6">
+      <h2 class="text-2xl font-semibold text-[#bfa97a]">Popular Now</h2>
+      <a href="#" class="text-[#bfa97a] hover:underline">View All</a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- 8 buku -->
+      <template id="bookCard">
+        <div class="bg-[#1f1f1f] shadow-md rounded-lg p-4 border border-[#2b2b2b] hover:scale-[1.02] transition hover:shadow-lg hover:shadow-[#bfa97a]/10">
+          <img src="" alt="Book" class="w-full h-64 object-cover mb-4 rounded-lg">
+          <h3 class="font-semibold text-lg text-white mb-2"></h3>
+          <div class="flex text-[#bfa97a] mb-2">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star text-gray-600"></i>
+          </div>
+          <p class="text-gray-400 text-sm mb-2"></p>
+          <div class="flex items-center gap-2">
+            <img src="media/Author avatar.png" alt="User" class="w-6 h-6 rounded-full">
+            <p class="text-sm text-gray-300"><span class="name"></span> <span class="text-gray-500 text-xs time"></span></p>
+          </div>
+        </div>
+      </template>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/9786020639512_selena_cov__w149_hauto 2.png" alt="Selena" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Selena</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Tere Liye</p>
+        <div class="flex items-center gap-2">
+          <img src="media/Top 30 Instagram Photo Ideas to Steal.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Andre Syak <span class="text-gray-500 text-xs">• 1 week ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Laskar Pelangi Design_ Andreas Kusumahadi.jpeg" alt="Laskar Pelangi" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Laskar Pelangi</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Andrea Hirata</p>
+        <div class="flex items-center gap-2">
+          <img src="media/aestheticp.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Nadia Fara <span class="text-gray-500 text-xs">• 2 days ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Dilan1990 (Dilan1).jpeg" alt="Dilan 1990" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Dilan 1990</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star text-gray-600"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Pidi Baiq</p>
+        <div class="flex items-center gap-2">
+          <img src="media/sky.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Riana <span class="text-gray-500 text-xs">• 3 days ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Pulang.jpeg" alt="Pulang" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Pulang</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Leila S. Chudori</p>
+        <div class="flex items-center gap-2">
+          <img src="media/pp1.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Aqila <span class="text-gray-500 text-xs">• 5 days ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Negeri 5 Menara.jpeg" alt="Negeri 5 Menara" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Negeri 5 Menara</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star text-gray-600"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Ahmad Fuadi</p>
+        <div class="flex items-center gap-2">
+          <img src="media/pp2.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Ilham <span class="text-gray-500 text-xs">• 2 weeks ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Bumi manusia_ Roman terbaik Indonesia_.jpeg" alt="Bumi Manusia" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Bumi Manusia</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Pramoedya A. Toer</p>
+        <div class="flex items-center gap-2">
+          <img src="media/pp3.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Sarah <span class="text-gray-500 text-xs">• 4 days ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Goodreads.jpeg" alt="Ronggeng Dukuh Paruk" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Ronggeng Dukuh Paruk</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Ahmad Tohari</p>
+        <div class="flex items-center gap-2">
+          <img src="media/pp4.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Laila <span class="text-gray-500 text-xs">• 3 weeks ago</span></p>
+        </div>
+      </div>
+
+      <div class="bg-[#1f1f1f] p-4 rounded-lg border border-[#2b2b2b] hover:shadow-[#bfa97a]/10 hover:shadow-lg transition">
+        <img src="media/Anak Semua Bangsa.jpeg" alt="Anak Semua Bangsa" class="w-full h-64 object-cover mb-4 rounded-lg">
+        <h3 class="font-semibold text-lg text-white mb-2">Anak Semua Bangsa</h3>
+        <div class="flex text-[#bfa97a] mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star text-gray-600"></i><i class="far fa-star text-gray-600"></i></div>
+        <p class="text-gray-400 text-sm mb-2">Pramoedya A. Toer</p>
+        <div class="flex items-center gap-2">
+          <img src="media/pp3.jpeg" alt="" class="w-6 h-6 rounded-full">
+          <p class="text-sm text-gray-300">Dwi <span class="text-gray-500 text-xs">• 1 month ago</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendation -->
+  <section class="relative bg-[#1f252b] max-w-7xl mx-auto rounded-[40px] py-16 px-6 mt-10 shadow-lg">
+    <h2 class="text-3xl md:text-4xl font-semibold mb-6 text-center text-[#bfa97a] font-meri">
+      Recommended books <br> from you to review
+    </h2>
+    <form class="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-xl mx-auto">
+      <input type="text" placeholder="Write your recommendation"
+        class="w-full bg-[#2b2f36] text-gray-200 px-4 py-2 border border-[#3b3f45] rounded focus:outline-none focus:ring-2 focus:ring-[#bfa97a]" />
+      <button type="submit" class="bg-[#bfa97a] text-[#121212] font-semibold px-6 py-2 rounded hover:bg-[#c7b589] transition">
+        Submit
+      </button>
+    </form>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-12 px-6 bg-[#121212]">
+    <h2 class="text-2xl font-semibold text-center text-[#bfa97a] mb-10 font-meri">What our readers say</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+      <div class="bg-[#1c1f24] p-6 rounded-lg shadow-md border border-[#2b2b2b]">
+        <img src="media/pp2.jpeg" alt="User 1" class="mx-auto rounded-full mb-4 w-16 h-16 object-cover">
+        <p class="text-sm text-gray-400 italic">"I feel very helped with the books provided here. It keeps me reading daily."</p>
+        <p class="mt-3 font-semibold text-[#bfa97a]">Nia Anifah</p>
+      </div>
+      <div class="bg-[#1c1f24] p-6 rounded-lg shadow-md border border-[#2b2b2b]">
+        <img src="media/Top 30 Instagram Photo Ideas to Steal.jpeg" alt="User 2" class="mx-auto rounded-full mb-4 w-16 h-16 object-cover">
+        <p class="text-sm text-gray-400 italic">"Many great books accompany my evenings. Thank you!"</p>
+        <p class="mt-3 font-semibold text-[#bfa97a]">Rizal Hanafi</p>
+      </div>
+      <div class="bg-[#1c1f24] p-6 rounded-lg shadow-md border border-[#2b2b2b]">
+        <img src="media/pp4.jpeg" alt="User 3" class="mx-auto rounded-full mb-4 w-16 h-16 object-cover">
+        <p class="text-sm text-gray-400 italic">"This website is full of recommended reads for my review list."</p>
+        <p class="mt-3 font-semibold text-[#bfa97a]">Riawanisa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1c1f24] text-gray-400 py-8 mt-10 border-t border-[#2b2b2b]">
+    <div class="max-w-7xl mx-auto text-center text-sm">
+      <p>&copy; 2025 ReviewBook. All rights reserved.</p>
+      <p class="mt-2 text-gray-500">Follow us on
+        <a href="#" class="text-[#bfa97a] mx-1 hover:underline"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-[#bfa97a] mx-1 hover:underline"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-[#bfa97a] mx-1 hover:underline"><i class="fab fa-instagram"></i></a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
